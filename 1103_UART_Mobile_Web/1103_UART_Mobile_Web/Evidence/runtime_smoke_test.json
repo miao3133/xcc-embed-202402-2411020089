@@ -1,0 +1,28 @@
+{
+  "checked_at": "2026-12-02T08:44:14+08:00",
+  "board": "STM32F407ZET6",
+  "probe": "jixin.pro CMSIS-DAP_XH",
+  "probe_uid": "0001A0000000",
+  "serial_port": "COM3",
+  "firmware": "D:\\STM32\\Lab7_SerialWeb\\MDK-ARM\\Objects\\Lab7_SerialWeb.hex",
+  "flash_result": "PyOCD erased 32768 bytes and programmed 31744 bytes; reset",
+  "gateway_pid": 16276,
+  "http_listen_pid": 16276,
+  "http": "http://127.0.0.1:8765/",
+  "local_interface_ipv4": "10.3.221.25",
+  "api_status": "ok",
+  "connected": true,
+  "sample": {
+    "seq": 103,
+    "temperature": 20.6,
+    "humidity": 50.0,
+    "received_at": "2026-12-02T08:44:14+08:00"
+  },
+  "sample_age_seconds": 0.4,
+  "sync": {
+    "state": "success",
+    "message": "开发板 TIME,OK 已确认（探测 7 字节，补齐 0 字节）",
+    "updated_at": "2026-12-02T08:41:44+08:00"
+  },
+  "phone_hotspot_test": "not tested"
+}

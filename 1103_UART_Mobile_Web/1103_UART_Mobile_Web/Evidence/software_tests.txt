@@ -1,0 +1,17 @@
+Gateway unittest:
+test_build_computer_local_time_packet (test_gateway.GatewayTests.test_build_computer_local_time_packet) ... ok
+test_cache_error_stale_disconnect_and_history_bound (test_gateway.GatewayTests.test_cache_error_stale_disconnect_and_history_bound) ... ok
+test_http_cache_and_queued_sync (test_gateway.GatewayTests.test_http_cache_and_queued_sync) ... ok
+test_probe_resync_offsets_zero_through_six_and_ack_wrap (test_gateway.GatewayTests.test_probe_resync_offsets_zero_through_six_and_ack_wrap) ... ok
+test_protocol_parser (test_gateway.GatewayTests.test_protocol_parser) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.538s
+
+OK
+
+Production C logic:
+PASS: 76726 checks; production C calendar, packet/ACK, clock and asynchronous DHT11 logic.
+Hardware not simulated: physical UART, NVIC latency, GPIO electrical timing, LCD, FSMC, buttons, flashing.
+
+Frontend JavaScript syntax: node --check PASS

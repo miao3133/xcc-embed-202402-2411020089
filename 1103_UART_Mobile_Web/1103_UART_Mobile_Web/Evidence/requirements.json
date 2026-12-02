@@ -1,0 +1,934 @@
+[
+  {
+    "Type": "ControlType.Pane",
+    "Name": "微信"
+  },
+  {
+    "Type": "ControlType.Pane",
+    "Name": "微信"
+  },
+  {
+    "Type": "ControlType.Button",
+    "Name": "最小化"
+  },
+  {
+    "Type": "ControlType.Button",
+    "Name": "最大化"
+  },
+  {
+    "Type": "ControlType.Button",
+    "Name": "关闭"
+  },
+  {
+    "Type": "ControlType.Button",
+    "Name": "点按该按钮可后退，点按上下文菜单可查看历史记录"
+  },
+  {
+    "Type": "ControlType.Button",
+    "Name": "恢复"
+  },
+  {
+    "Type": "ControlType.Button",
+    "Name": "点按该按钮可后退，点按上下文菜单可查看历史记录"
+  },
+  {
+    "Type": "ControlType.Button",
+    "Name": "更多"
+  },
+  {
+    "Type": "ControlType.Button",
+    "Name": "关闭"
+  },
+  {
+    "Type": "ControlType.Document",
+    "Name": "实验要求"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "💡 快速上手"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "实验要求"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "MD"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "实验要求"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "\n"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "前置：已完成串口校时、DHT11与LCD实验。共4学时，45分钟讲解、135分钟操作。Windows 11，CubeMX＋CubeIDE或CubeMX＋Keil，任选一条路线，两条路线执行相同业务协议。"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "\n"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "一、目标与成果"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "\n"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "本实验在已有本地显示基础上增加“USART1经板载USB串口桥上传到电脑”，电脑提供HTTP服务，手机通过浏览器查看真实温湿度。能解释采集、传输、缓存、网页请求与校时确认的完整路径，能用分阶段测试定位故障。"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "\n"
+  },
+  {
+    "Type": "ControlType.Image",
+    "Name": "网络拓扑"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "\n"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "电脑充当串口到网络的网关，开发板本身无需Wi-Fi。手机页面保留深色科技风、大字温湿度、趋势、状态、更新时间和校时按钮。不得用随机数代替硬件测量结果完成实板验收。"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "\n"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "二、设备与资料"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "\n"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "●"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "星火STM32F407ZET6开发板、LCD、板载DHT11、数据USB线，Windows 11笔记本与手机。"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "\n"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "●"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "CubeMX、CubeIDE或Keil（ARM Compiler 6、C99、MicroLIB及STM32F4设备包）。"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "\n"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "●"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "Python 3.9或更新版。安装pyserial，串口助手仅用于阶段检查，运行上位机时应关闭。"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "\n"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "●"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "教师提供前一实验代码与本包完整参考工程。本包保留原第11/17章参考源码。"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "\n"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "\n"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "三、必做任务"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "\n"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "1"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "."
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "保留LCD日期时间、DHT11采集、TIM6软件计时、TIM7数码管扫描与按键调时。"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "\n"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "2"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "."
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "USART1经板载USB串口桥上传到电脑。采样周期与上电等待符合原实验要求，网络或电脑异常不停止本地功能。"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "\n"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "3"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "."
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "完整解析业务消息。识别ENV、ERR、ACK和TIME，说明为何不能继续按旧版二进制ACK方式读取。"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "\n"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "4"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "."
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "上位机保存最新有效样本和接收时间，网页每秒请求缓存，不能每次网页访问都重新打开设备或重新采样。"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "\n"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "5"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "."
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "传感器失败保留旧值并标错，超过7秒无有效样本标记过期，断开不显示“正常”。历史最多180个样本，重启不保留。"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "\n"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "6"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "."
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "手机点击校时，上位机采用电脑本地日期时间，开发板合法性检查后确认。HTTP 202只表示排队，不等于校时成功。"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "\n"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "7"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "."
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "验证两种热点中的至少一种：手机开热点电脑连接，或电脑开热点手机连接。写明使用的IP、端口和网络方式。"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "\n"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "8"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "."
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "完整记录正常、失败、断线及恢复过程。软件模拟结果与真实硬件结果分别标注。"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "\n"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "四、功能边界"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "\n"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "基础版未使用RTC，复位恢复初值，日期不自动跨日、断电不保持。七字节下行仍无帧头；修订版上位机先用0xFF探测并恢复组包边界，再发送实际日期时间。设备断开后上位机尝试重连，端口名变化需重启指定新端口。"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "\n"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "五、操作时间安排"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "\n"
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "时间 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "内容 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "阶段成果 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "0—20分钟 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "原工程复核、编译与设备通路检查 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "本地功能可运行 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "20—55分钟 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "串口上报协议与电脑解析 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "电脑收到真实ENV "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "55—90分钟 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "上位机服务、本机网页及校时 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "浏览器能显示并确认校时 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "90—115分钟 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "热点、手机访问、断线与异常 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "手机端结果与状态可信 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "115—135分钟 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "分层验收、排错记录与提交 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "完整证据与可复现工程 "
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "复杂驱动与网页布局由教师提供参考，学生重点完成协议分析、配置、整合与验证，不要求在135分钟内从零编写所有底层实现。"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "\n"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "六、验收记录"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "\n"
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "编号 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "操作 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "预期结果 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "T1 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "编译下载，退出调试并运行 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "LCD、时钟和采集继续工作 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "T2 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "串口助手观察ENV文本 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "每次有效采样形成一条完整消息 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "T3 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "本机访问HTTP网页 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "真实数据持续更新 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "T4 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "手机访问电脑对应IP:8765 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "与电脑看到相同数据 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "T5 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "点击校时 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "收到TIME确认后显示成功 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "T6 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "发送非法完整日期 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "拒绝更新，不破坏原时钟 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "T7 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "故障注入传感器错误 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "保留上次读数及时间，显示异常 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "T8 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "停止有效数据超过7秒 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "网页标记过期 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "T9 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "拔出USB再插回同一端口 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "显示断开，恢复后重新接收有效数据 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "T10 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "停止服务或刷新网页 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "正确提示服务不可用或恢复，不能伪造成功 "
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "不得带电拆卸DHT11或改线。T7可在测试副本中注入失败返回值，恢复代码后重新下载；没有真实故障条件时记录“未实测”，不能拿模拟通过代替。"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "\n"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "七、提交与评分"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "\n"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "提交完整工程、.ioc、构建产物、上位机源码和启动参数、实验报告，以及电脑/手机截图或视频。报告逐项填写输入、预期、实际、证据、是否通过，标明网卡热点与端口；解释一个真实排错案例。允许大模型辅助，但需记录采纳修改并现场解释。"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "\n"
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "项目 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "分值 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "设备通信、协议及校时确认 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "30 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "上位机解析与数据缓存 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "20 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "手机访问与界面状态 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "20 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "异常恢复及本地功能保留 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "15 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "测试记录与解释 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "10 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "工程完整性 "
+  },
+  {
+    "Type": "ControlType.DataItem",
+    "Name": "5 "
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "拓展可以选择持久化、多设备、可靠协议或云端接入，不能代替基础任务。所有尚未完成的硬件测试必须如实记录。"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "\n"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "修订版补充验收"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "\n"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "解释9000、8765、8766用途，指出电脑与ESP各自的IP归属；比较本机回环与手机Wi-Fi访问。观察网页数据接收时间与LCD软件时钟的区别，复位后重新校时。"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "\n"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "在可控测试副本中制造1—6字节错位，验证上位机能重同步；说明为何选0xFF而不是0x00。不得用任意随机数据代替可复现测试。"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "\n"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "​"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "若有收获，就点个赞吧"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": ""
+  },
+  {
+    "Type": "ControlType.Hyperlink",
+    "Name": "gaspar"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": ""
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "今天 14:22"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": ""
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "194"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": ""
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "0"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "IP 属地"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "四川"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "  "
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "举报"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "分享到："
+  },
+  {
+    "Type": "ControlType.Image",
+    "Name": "long"
+  },
+  {
+    "Type": "ControlType.Button",
+    "Name": "正文"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "Ctrl + B"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "粗体"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "  "
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "\n"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "  "
+  },
+  {
+    "Type": "ControlType.Button",
+    "Name": "回复"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "1686"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "字"
+  },
+  {
+    "Type": "ControlType.Image",
+    "Name": "语雀. 要获取缺失的图片说明，请打开上下文菜单。"
+  },
+  {
+    "Type": "ControlType.Hyperlink",
+    "Name": "关于语雀"
+  },
+  {
+    "Type": "ControlType.Hyperlink",
+    "Name": "使用帮助"
+  },
+  {
+    "Type": "ControlType.Hyperlink",
+    "Name": "数据安全"
+  },
+  {
+    "Type": "ControlType.Hyperlink",
+    "Name": "服务协议"
+  },
+  {
+    "Type": "ControlType.Hyperlink",
+    "Name": "English"
+  },
+  {
+    "Type": "ControlType.Hyperlink",
+    "Name": "gaspar"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "嵌入式系统-2024级"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "搜索"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "Ctrl + J"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "首页"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "目录"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "实验5 让 STM32 与电脑进行串口双向通信"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "实验6 串口校时与温湿度监测"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "实验7 串口上报与手机网页监测"
+  },
+  {
+    "Type": "ControlType.Hyperlink",
+    "Name": "ppt"
+  },
+  {
+    "Type": "ControlType.Hyperlink",
+    "Name": "时序图——简版"
+  },
+  {
+    "Type": "ControlType.Hyperlink",
+    "Name": "实验要求"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "实验手册"
+  },
+  {
+    "Type": "ControlType.Hyperlink",
+    "Name": "参考效果"
+  },
+  {
+    "Type": "ControlType.Hyperlink",
+    "Name": "随书代码"
+  },
+  {
+    "Type": "ControlType.Hyperlink",
+    "Name": "STM32F407 + ILI9341 入门实验一：通过FSMC读写ILI9341（CubeIDE版）"
+  },
+  {
+    "Type": "ControlType.Hyperlink",
+    "Name": "STM32F407 + ILI9341 入门实验一：通过FSMC读写ILI9341 （Keil版）"
+  },
+  {
+    "Type": "ControlType.Hyperlink",
+    "Name": "STM32F407 + ILI9341 入门实验二：双显示从0动手实现（Keil 版）"
+  },
+  {
+    "Type": "ControlType.Hyperlink",
+    "Name": "STM32F407 + ILI9341 入门实验二：双显示从0动手实现（STM32CubeIDE 版）"
+  },
+  {
+    "Type": "ControlType.Hyperlink",
+    "Name": "无标题文档"
+  },
+  {
+    "Type": "ControlType.Hyperlink",
+    "Name": "ppt及其他"
+  },
+  {
+    "Type": "ControlType.Hyperlink",
+    "Name": "如何使用github提交作业"
+  },
+  {
+    "Type": "ControlType.Hyperlink",
+    "Name": "填写github仓库地址-1班"
+  },
+  {
+    "Type": "ControlType.Hyperlink",
+    "Name": "填写github仓库地址-2班"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "学习素材"
+  },
+  {
+    "Type": "ControlType.Hyperlink",
+    "Name": "1 参考手册"
+  },
+  {
+    "Type": "ControlType.Hyperlink",
+    "Name": "2 串口通信"
+  },
+  {
+    "Type": "ControlType.Hyperlink",
+    "Name": "3 开发板测试方法"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "大纲"
+  },
+  {
+    "Type": "ControlType.Hyperlink",
+    "Name": "一、目标与成果"
+  },
+  {
+    "Type": "ControlType.Hyperlink",
+    "Name": "二、设备与资料"
+  },
+  {
+    "Type": "ControlType.Hyperlink",
+    "Name": "三、必做任务"
+  },
+  {
+    "Type": "ControlType.Hyperlink",
+    "Name": "四、功能边界"
+  },
+  {
+    "Type": "ControlType.Hyperlink",
+    "Name": "五、操作时间安排"
+  },
+  {
+    "Type": "ControlType.Hyperlink",
+    "Name": "六、验收记录"
+  },
+  {
+    "Type": "ControlType.Hyperlink",
+    "Name": "七、提交与评分"
+  },
+  {
+    "Type": "ControlType.Hyperlink",
+    "Name": "修订版补充验收"
+  },
+  {
+    "Type": "ControlType.Text",
+    "Name": "Adblocker"
+  }
+]

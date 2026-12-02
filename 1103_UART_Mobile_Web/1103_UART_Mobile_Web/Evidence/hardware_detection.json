@@ -1,0 +1,6 @@
+{
+  "checked_at": "2026-12-01T16:31:35+08:00",
+  "serial_ports": [],
+  "network_ipv4_observed": [],
+  "note": "No COM ports or IPv4 interface addresses were returned by the available local queries; firmware was not flashed and hotspot was not verified."
+}
